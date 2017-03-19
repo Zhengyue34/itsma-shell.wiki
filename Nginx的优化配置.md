@@ -95,3 +95,7 @@ include /etc/nginx/sites-enabled/*;
 }
 HTTP模块控制着nginx http处理的所有核心特性
 ```
+
+## Linux内核调优部分参数说明             
+http://www.ttlsa.com/nginx/web-server-nginx-optimization/               
+Linux内核参数部分默认值不适合高并发，一般临时方法可以通过调整/Proc文件系统，或者直接修改/etc/sysctl.conf配置文件永久保存
