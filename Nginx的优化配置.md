@@ -1,5 +1,6 @@
 #应用服务器的性能优化主要在合理使用CPU、内存、磁盘IO和网络IO四个方面,修改的唯一文件是/etc/nginx/nginx.conf,它主要包括这几个模块：        
-main work_proess等    
+main work_proess等         
+http://blog.csdn.net/xifeijian/article/details/20956605          
 events{事件驱动相关}    
 httpd{http相关配置}     
 server{虚拟主机}       
